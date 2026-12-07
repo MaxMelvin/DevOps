@@ -1,5 +1,3 @@
-
-
 \# Experiment 1: Git Essentials
 
 
@@ -44,9 +42,11 @@ Register Number: URK24CS9065
 
 
 
+Steve Love Jasmine <3
+
+
+
 \## Result
 
 Git operations were successfully performed.
-
-
 
